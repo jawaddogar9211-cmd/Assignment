@@ -1,0 +1,82 @@
+age = int(input("18: "))
+if age > 18:
+    print ("eligible for voting.")
+else:
+    print("not eligible for voting.")
+
+
+marks = int(input("50"))
+if marks < 25:
+    print("Grade F")
+elif marks < 45:
+    print("Grade E")
+elif marks < 50:
+    print("Grade D")
+elif marks < 60:
+    print("Grade C")
+elif marks < 80:
+    print("Grade B")
+else:
+    print("Grade A")
+
+number = int(input("20"))
+if number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+num = int(input(" 12"))
+if num % 7 == 0:
+    print("divisible by 7")
+else:
+    print("Not divisible by 7")
+
+num = int(input("35 "))
+num2 = int(input("40: "))
+if num > num2:
+    print("First number is greater.")
+elif num2 > num:
+    print("Second number is greater.")
+else:
+    print("Both numbers are equal.")
+
+num = int(input("19 "))
+if num % 5 == 0:
+    print("HELLO")
+else:
+    print("BYE")
+
+length = int(input(6))
+breadth = int(input(7))
+
+if length == breadth:
+    print("It is a Square")
+else:
+    print("It is a Rectangle")
+
+length = int(input(6))
+breadth = int(input(7))
+
+if length == breadth:
+    print("It is a Square")
+else:
+    print("It is a Rectangle")
+
+age = int(input("40"))
+gender = input("Male")
+marital_status = input("no")
+
+if gender == "F":
+    print("Urban areas only")
+
+elif gender == "M":
+    if age >= 20 and age <= 40:
+        print("Anywhere")
+    elif age > 40 and age <= 60:
+        print("Urban areas only")
+    else:
+        print("ERROR")
+
+else:
+    print("ERROR")
+
